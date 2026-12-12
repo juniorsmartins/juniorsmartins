@@ -85,9 +85,11 @@ Desenvolvedor Full Stack em contínua evolução na área de tecnologia. Combino
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0E76A8?style=for-the-badge&logo=brain&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![MCP Playwright](https://img.shields.io/badge/MCP%20Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![MCP Context7](https://img.shields.io/badge/MCP%20Context7-0A0A0A?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0E76A8?style=for-the-badge&logo=brain&logoColor=white)
 
 ---
 
