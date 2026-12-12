@@ -24,6 +24,9 @@ Desenvolvedor Full Stack em contínua evolução na área de tecnologia. Combino
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Multer](https://img.shields.io/badge/Multer-FF6F00?style=for-the-badge&logo=node.js&logoColor=white)
+![CORS](https://img.shields.io/badge/CORS-4A5568?style=for-the-badge&logo=security&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
 **Banco de Dados & Migração:**  
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -79,6 +82,8 @@ Desenvolvedor Full Stack em contínua evolução na área de tecnologia. Combino
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0E76A8?style=for-the-badge&logo=brain&logoColor=white)
+![MCP Playwright](https://img.shields.io/badge/MCP%20Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![MCP Context7](https://img.shields.io/badge/MCP%20Context7-0A0A0A?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
 ---
 
