@@ -81,7 +81,7 @@ Desenvolvedor Full Stack em contínua evolução na área de tecnologia. Combino
 
 **Inteligência Artificial & Engenharia de Prompts:**  
 ![LangChain.js](https://img.shields.io/badge/LangChain.js-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0F2C2C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph.js](https://img.shields.io/badge/LangGraph.js-0F2C2C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-2F4F4F?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white)
 ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
